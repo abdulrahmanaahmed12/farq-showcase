@@ -1,0 +1,16 @@
+# Farq (فرق): salary changes, caught early
+
+A small tool for businesses that keep payroll in a spreadsheet. Give it last month and this month, and it lists who got a different salary, who joined and who left, with the last day to report a wage change under the Bahrain rule that starts in January 2027.
+
+- Files are read in the browser and never uploaded
+- Arabic and English, laptop and phone, works offline
+- Excel, CSV, PDF and calendar exports
+
+![Comparison on a laptop](images/laptop.png)
+![النسخة العربية](images/laptop-arabic.png)
+
+<img src="images/phone-arabic.png" width="300" alt="Arabic on a phone"> <img src="images/phone.png" width="300" alt="English on a phone">
+
+Sample names and amounts are invented.
+
+Built with TypeScript and Vite, hosted as static files on Cloudflare.
