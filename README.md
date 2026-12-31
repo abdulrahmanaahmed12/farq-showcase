@@ -2,7 +2,7 @@
 
 **Live:** https://farq.abdulrahmanbh.com
 
-A small tool for businesses that keep payroll in a spreadsheet. Give it last month and this month, and it lists who got a different salary, who joined and who left, with the last day to report a wage change (one date for everyone, or its own date for each change) under the Bahrain rule that starts in January 2027.
+A small tool for businesses that keep payroll in a spreadsheet. Give it last month and this month, and it lists who got a different salary, who joined and who left, with the last day to report a wage change (one date for everyone, or its own date for each change) under the Bahrain rule that starts in January 2027. Companies with several branches can add each branch’s file to the same month.
 
 - Shows who changed bank account, and accounts shared by two people
 - Checks one month on its own before it is paid
